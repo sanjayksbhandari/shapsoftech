@@ -59,21 +59,21 @@ const testimonials = [
   {
     name: "Priya Verma",
     role: "Founder",
-    company: "TechFlow Startup",
+    company: "NexaByte Systems",
     text: "Shap Softech took our MVP from concept to production in 3 months. Their team was responsive, collaborative, and delivered exactly what we needed without unnecessary complexity.",
     rating: 5,
   },
   {
     name: "Vikram Singh",
     role: "CTO",
-    company: "GrowthScale Dev",
+    company: "CloudSprint Labs",
     text: "Working with Shap Softech felt like extending our team. They understood our tech stack preferences and delivered clean, maintainable code that we could easily build upon.",
     rating: 5,
   },
   {
     name: "Sarah Khan",
     role: "Product Lead",
-    company: "InnovateLabs",
+    company: "PixelForge Technologies",
     text: "Great experience from start to finish. The team was transparent about timelines, proactive in problem-solving, and genuinely cared about shipping quality software.",
     rating: 5,
   },
@@ -122,7 +122,7 @@ export default function HomePage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="text-5xl sm:text-6xl lg:text-[4.5rem] font-bold text-white leading-[1.1] mb-6 tracking-tight"
+              className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.12] mb-5 tracking-tight"
             >
               Helping Businesses
               <br />
@@ -136,7 +136,7 @@ export default function HomePage() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="text-slate-300 text-xl leading-relaxed mb-10 max-w-2xl"
+              className="text-slate-300 text-lg lg:text-xl leading-relaxed mb-10 max-w-2xl"
             >
               Shap Softech is a modern software development and IT consulting startup. We help startups and growing businesses build scalable digital products, reliable web and mobile applications, and modern technology solutions.
             </motion.p>

@@ -8,6 +8,15 @@ export const metadata: Metadata = {
   title: "Shap Softech | Enterprise IT Solutions & Software Development",
   description: "Shap Softech delivers enterprise-grade software development, cloud solutions, AI integration, and digital transformation services globally.",
   keywords: "software development, IT consulting, cloud solutions, AI automation, Java development, React, Next.js, enterprise software",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-shap.png", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/favicon-shap.png",
+  },
   openGraph: {
     title: "Shap Softech | Enterprise IT Solutions",
     description: "Transforming Ideas Into Scalable Digital Solutions",

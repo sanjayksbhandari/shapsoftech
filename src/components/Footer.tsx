@@ -84,16 +84,14 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 flex items-center justify-center">
-                <Image
-                  src="/shap_softech_logo.png"
-                  alt="Shap Softech Logo"
-                  width={100}
-                  height={30}
-                  className="h-8 w-auto object-contain"
-                  priority
-                />
-              </div>
+              <Image
+                src="/shap_softech_logo_tight.png"
+                alt="Shap Softech Logo"
+                width={280}
+                height={124}
+                className="w-44 sm:w-52 h-auto object-contain"
+                priority
+              />
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
               Modern software development and IT consulting. We help startups and growing businesses build scalable digital products and reliable technology solutions. Founded 2026.

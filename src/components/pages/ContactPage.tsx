@@ -47,7 +47,7 @@ export default function ContactPage() {
                     { icon: Mail, label: "Email", value: "support@shapsoftech.com", href: "mailto:support@shapsoftech.com" },
                     { icon: Phone, label: "Phone", value: "+91 9625568909", href: "tel:+919625568909" },
                     { icon: MessageCircle, label: "WhatsApp", value: "Chat with us", href: "https://wa.me/919625568909" },
-                    { icon: MapPin, label: "Office", value: "Pune, Maharashtra, India", href: "#" },
+                    { icon: MapPin, label: "Office", value: "New Delhi, India", href: "#" },
                     { icon: Clock, label: "Business Hours", value: "Mon–Fri, 9 AM – 6 PM IST", href: "#" },
                   ].map(({ icon: Icon, label, value, href }) => (
                     <a
@@ -194,7 +194,7 @@ export default function ContactPage() {
         <div className="h-64 bg-[#e8eef6] flex items-center justify-center">
           <div className="text-center text-slate-400">
             <MapPin size={32} className="mx-auto mb-2 text-blue-400" />
-            <p className="font-medium">Pune, Maharashtra, India</p>
+            <p className="font-medium">New Delhi, India</p>
             <p className="text-sm">Google Maps Embed — Replace with your actual embed</p>
           </div>
         </div>

@@ -5,12 +5,12 @@ import { ArrowRight, Briefcase, MapPin, Clock, CheckCircle2, Heart, Coffee, Tren
 import { FadeUp, StaggerContainer, StaggerItem } from "@/components/AnimateIn";
 
 const openings = [
-  { title: "Senior Java Developer", dept: "Engineering", location: "Pune / Remote", type: "Full-time", exp: "4-6 years" },
-  { title: "React Frontend Developer", dept: "Engineering", location: "Pune / Remote", type: "Full-time", exp: "2-4 years" },
-  { title: "DevOps Engineer", dept: "Infrastructure", location: "Pune / Remote", type: "Full-time", exp: "3-5 years" },
-  { title: "UI/UX Designer", dept: "Design", location: "Pune", type: "Full-time", exp: "2-4 years" },
-  { title: "Business Analyst", dept: "Consulting", location: "Pune / Remote", type: "Full-time", exp: "3-5 years" },
-  { title: "Java Intern", dept: "Engineering", location: "Pune", type: "Internship", exp: "0-1 years" },
+  { title: "Senior Java Developer", dept: "Engineering", location: "New Delhi / Remote", type: "Full-time", exp: "4-6 years", status: "Expired" },
+  { title: "React Frontend Developer", dept: "Engineering", location: "New Delhi / Remote", type: "Full-time", exp: "2-4 years", status: "Expired" },
+  { title: "DevOps Engineer", dept: "Infrastructure", location: "New Delhi / Remote", type: "Full-time", exp: "3-5 years", status: "Expired" },
+  { title: "UI/UX Designer", dept: "Design", location: "New Delhi", type: "Full-time", exp: "2-4 years", status: "Expired" },
+  { title: "Business Analyst", dept: "Consulting", location: "New Delhi / Remote", type: "Full-time", exp: "3-5 years", status: "Expired" },
+  { title: "Java Intern", dept: "Engineering", location: "New Delhi", type: "Internship", exp: "0-1 years", status: "Expired" },
 ];
 
 const benefits = [
@@ -85,8 +85,8 @@ export default function CareersPage() {
       <section className="bg-slate-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeUp className="text-center mb-14">
-            <h2 className="text-3xl font-bold text-[#0B1F3A] mb-3">Open Positions</h2>
-            <p className="text-slate-500">Find your next opportunity with us.</p>
+            <h2 className="text-3xl font-bold text-[#0B1F3A] mb-3">Positions (Currently Closed)</h2>
+            <p className="text-slate-500">All listed roles are currently expired. Please check back later for new openings.</p>
           </FadeUp>
           <div className="space-y-4">
             {openings.map((job, i) => (
@@ -109,8 +109,11 @@ export default function CareersPage() {
                     <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold">
                       {job.dept}
                     </span>
-                    <button className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg hover:bg-blue-700 transition-colors">
-                      Apply Now <ArrowRight size={14} />
+                    <button
+                      disabled
+                      className="flex items-center gap-1.5 px-4 py-2 bg-slate-200 text-slate-500 text-sm font-semibold rounded-lg cursor-not-allowed"
+                    >
+                      {job.status}
                     </button>
                   </div>
                 </div>
@@ -193,7 +196,7 @@ export default function CareersPage() {
                   >
                     <option value="">Select a position</option>
                     {openings.map((o) => (
-                      <option key={o.title} value={o.title}>{o.title}</option>
+                      <option key={o.title} value={o.title}>{o.title} (Expired)</option>
                     ))}
                   </select>
                 </div>
